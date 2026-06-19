@@ -30,7 +30,7 @@ app.use(express.json());
 app.use("/api/users", userRoutes);
 
 // Health check
-app.get("/", (req, res) => res.json({ message: "Second deployment successful" }));
+app.get("/", (req, res) => res.json({ message: "Third deployment successful" }));
 
 // 404 handler
 app.use((req, res) => res.status(404).json({ success: false, message: "Route not found" }));
